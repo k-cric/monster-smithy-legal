@@ -1,93 +1,196 @@
 # Monster Smithy — Privacy Policy / 개인정보처리방침
 
+Last updated / 최종 수정: 2026-12-17
 
-Last updated / 최종 수정: 2026-12-12
-
-Monster Smithy ("the app") is a game made by an individual developer, now in a
-small closed test on Google Play.
+Monster Smithy ("the app") is a game made by an individual developer.
 
 ## English
 
-**The game does not collect personal data.** It never asks for your name, email,
-contacts or location, has no accounts, and does not collect the advertising ID.
+**Summary.** The game itself does not collect personal data. The Android version
+shows ads through Google AdMob and sells optional items through Google Play.
+Those Google services collect some data, described below. Other versions (PC,
+Mac, web) have no ads, no purchases and collect nothing.
 
-- **No ads, no purchases.** This version shows no ads and sells nothing.
-- **Kept only on your device.** The app keeps your game progress (the save
-  file) and a small play log used by the "Playtest results" screen (play time,
-  village stage, upgrades, counts of monsters defeated and items made and sold).
-  They never leave your device unless you copy the result code and send it to
-  the developer yourself. Uninstalling the app or clearing its storage deletes
-  them.
-- **Anonymous play statistics (Android, outside the EEA, the UK and
-  Switzerland).** To see how far players get and where the game is too hard, the
-  app sends a few anonymous play events to Google Analytics for Firebase:
-  the first monster defeated, the first weapon sold and the first upgrade bought in a
-  new game (each once, with the seconds played until then), reaching a new era (with total play minutes), the length of a play session
-  (the era, how many monsters the smith defeated, how many crops were picked in
-  the garden and the seconds spent in the garden), the smith falling (the era), starting a new village (which
-  village, the shards earned and the minutes played in the village just finished), and coins collected for time away (minutes
-  away); after the ending also: a village beginning (which village), today's
-  commission started and finished (the era, the village, the seconds it took and
-  whether it was finished in time) and a weapon added to the showcase (which
-  weapon, how many stars, the village); from the bronze age also: a garden plot
-  picked (which crop, the era, the village and how much fertilizer went into it). Firebase also records app opens and sessions, the device model, the
-  Android and app versions, an app-instance ID (a random ID for this
-  installation) and an approximate location (country/region) derived from the
-  IP address. The app sets no user ID, never sends your name, email or game
-  save, and the statistics are never used for ads. The data is sent encrypted
-  (HTTPS). The developer sees only totals in the Firebase reports.
-  When the phone's SIM, network or region setting is in the European Economic
-  Area, the UK or Switzerland, these statistics are switched off.
-  Google's handling of this data: https://firebase.google.com/support/privacy
-- **How long.** Google Analytics keeps the event data for at most 14 months
-  (the retention period set in the developer's Analytics settings) and then
-  deletes it. Uninstalling the app removes the app-instance ID, so new data can
-  no longer be linked to earlier data. Because nothing names you, the developer
-  cannot find one person's statistics to delete them.
-- **Permissions.** The app uses only internet access, network state and wake
-  lock (needed by the statistics library). It does not ask for any permission
-  that shows a prompt.
+**Ads (Android only).** The Android app uses the Google Mobile Ads SDK (AdMob)
+to show ads at breaks in play and when you choose to watch a reward ad. To show
+and measure ads and to prevent fraud, Google may collect and process:
+- your device's advertising ID, app set ID and other device identifiers, and, where
+  applicable, identifiers related to an account signed in on the device,
+- IP address (from which an approximate location can be inferred),
+- app launches, taps, ad and video views and other app activity,
+- diagnostic information about the app and the ads SDK, such as launch time, hang rate
+  and energy use.
+Google's use of this data is described at
+https://policies.google.com/technologies/partner-sites .
+You can reset or delete your advertising ID or opt out of personalized ads in
+your Android settings (Settings › Privacy › Ads).
+
+**Consent.** If you are in the European Economic Area, the UK or Switzerland, the
+app asks for your consent through Google's consent form (User Messaging
+Platform) before ads are requested. You can change your choice later from the
+app's pause menu (Privacy options).
+
+**Purchases (Android only).** Optional purchases (remove ads, a starter pack,
+cosmetic items) are handled by Google Play Billing. Google processes your payment;
+the developer never sees your payment details. The app only receives which
+items your Google account owns, so it can unlock them and restore them.
+
+**Kept only on your device.** The app keeps on your device: your game progress
+(the save file), a small play log used by the "Playtest results" screen (play time,
+village stage, upgrades, counts of monsters defeated and items made and sold), which
+items you own, and simple counters (how many ads were shown, how many reward ads you
+chose to watch, how many purchases were made). They never leave your device unless you
+copy the result code and send it to the developer yourself. Uninstalling the app or
+clearing its storage deletes them.
+
+**Anonymous play statistics (Android only, outside the EEA, the UK and Switzerland).** To
+see how far players get, where the game is too hard and whether ads drive players away, the
+Android app sends a few anonymous play events to Google Analytics for Firebase:
+- Start of a new game: the first monster defeated, the first weapon sold and the first
+  upgrade bought (each once, with the seconds played until then).
+- Progress: reaching a new era (with total play minutes and, for the era just finished, the
+  seconds spent hunting in the cave and walking old and new materials home); the smith
+  falling (the era); starting a new village (which village, the shards earned, the minutes
+  played in the village just finished and the same three times for its last era); coins
+  collected for time away (minutes away).
+- Sessions: the length of a play session, the era, how many monsters the smith defeated, how
+  many crops were picked in the garden and the seconds spent in the garden.
+- Garden, from the bronze age: a garden plot picked (which crop, the era, the village and how
+  much fertilizer went into it).
+- The ending: reaching it (which village, the minutes played in it).
+- After the ending: a village beginning (which village), today's commission started and
+  finished (the era, the village, the seconds it took and whether it was finished in time)
+  and a weapon added to the showcase (which weapon, how many stars, the village).
+- Ads and store: an ad being shown (which kind), a reward ad being offered and watched (which
+  reward), the store screen being opened (the era), an item being bought (which product), and
+  which ad test group this installation is in. The group is picked at random once, on the
+  device: some new installations see no ads between trips, so that the two can be compared.
+
+Firebase also records app opens and sessions, in-app purchase events (product, price), the
+device model, the Android and app versions, an app-instance ID (a random ID for this
+installation) and an approximate location (country/region) derived from the IP address. The
+app sets no user ID, never sends your name, email or game save, and does not collect the
+advertising ID for statistics. The statistics are never used to choose or personalize ads.
+The data is sent encrypted (HTTPS). The developer sees only totals in the Firebase reports,
+never data about a single named person. Where Google's consent form applies (the EEA, the UK
+and Switzerland), these statistics are switched off.
+Google's handling of this data: https://firebase.google.com/support/privacy
+
+**Game settings from the server (Android only, outside the EEA, the UK and Switzerland).**
+At start the app asks Firebase Remote Config for a few settings, such as how often ads may
+appear. For this Google receives a random installation ID, the app version, the device's
+language, country, time zone and Android version, and the IP address. No play records are
+sent with it.
+
+**How long.** Google Analytics keeps the event data for at most 14 months (the retention
+period set in the developer's Analytics settings) and then deletes it. Uninstalling the app
+removes the app-instance ID, so new data can no longer be linked to earlier data. Because
+nothing names you, the developer cannot find one person's statistics to delete them.
+
+**Permissions (Android).** The app uses internet access, network state, the advertising ID
+(ads), Google Play purchases, and wake lock (needed by the ads and statistics libraries). It
+does not ask for any permission that shows a prompt.
+
+**Earlier test versions.** Closed-test versions before 0.5.0 have no ads and no purchases, do
+not ask for game settings from the server, and switch the statistics off when the phone's SIM,
+network or region setting is in the EEA, the UK or Switzerland.
+
+**No other data.** The app never asks for your name, email, contacts or location. It has no
+crash reporting of its own, no accounts and no other third-party SDKs.
 
 **Children.** The app is not directed at children under 13.
 
-**Changes.** If this changes (for example, when ads or purchases are added),
-this policy will be updated before that version is released, and the date above
-will change.
+**Changes.** If this changes, this policy will be updated before that version
+is released, and the date above will change.
 
 **Contact.** jgkim0514@gmail.com
 
 ## 한국어
 
-**게임은 개인정보를 수집하지 않습니다.** 이름, 이메일, 연락처, 위치를 묻지 않고,
-계정이 없으며, 광고 ID를 수집하지 않습니다.
+**요약.** 게임 자체는 개인정보를 수집하지 않습니다. 안드로이드 버전은 Google
+AdMob으로 광고를 보여 주고, Google Play로 선택 구매 상품을 팝니다. 이 Google
+서비스가 아래 정보를 수집합니다. PC·Mac·웹 버전에는 광고와 결제가 없고 아무것도
+수집하지 않습니다.
 
-- **광고·결제 없음.** 이 버전에는 광고가 없고 아무것도 팔지 않습니다.
-- **기기 안에만 저장.** 앱은 기기 안에만 게임 진행 상황(저장 파일)과
-  "Playtest results" 화면용 간단한 플레이 기록(플레이 시간, 마을 단계, 업그레이드,
-  사냥·제작·판매 수)을 저장합니다. 이용자가 직접 기록 코드를 복사해 개발자에게
-  보내지 않는 한 기기 밖으로 나가지 않습니다. 앱을 지우거나 앱 저장공간을 지우면
-  함께 지워집니다.
-- **익명 플레이 통계 (안드로이드, 유럽경제지역·영국·스위스 제외).** 이용자가
-  어디까지 가는지, 어디가 너무 어려운지 보려고 앱은 익명 플레이 이벤트 몇 가지를
-  Google Analytics for Firebase로 보냅니다: 새 게임에서 처음 몬스터를 쓰러뜨림·처음 무기를 팖·처음 업그레이드를 삼(각 한 번, 그때까지 플레이한 초), 새 시대 도달(누적 플레이 시간 분), 한 번
-  플레이한 시간(그때 시대, 쓰러뜨린 몬스터 수, 텃밭에서 딴 작물 수, 텃밭에 머문 초), 대장장이가 쓰러짐(그때 시대), 새 마을 시작(몇 번째 마을,
-  얻은 조각, 끝낸 마을에서 플레이한 분), 자리를 비운 동안 번 코인 받기(비운 시간 분), 그리고 엔딩 뒤에는 마을 시작(몇 번째 마을), 오늘의 의뢰 시작·끝(시대, 몇 번째 마을, 걸린 초, 시간 안에 끝냈는지), 전시관에 무기 올림(어떤 무기, 별 몇 개, 몇 번째 마을), 청동기부터는 텃밭 한 칸 수확(어떤 작물, 시대, 몇 번째 마을, 거름을 몇 개 넣었는지). Firebase는 이와 함께 앱
-  실행과 세션, 기기 모델, 안드로이드·앱 버전, 앱 인스턴스 ID(이 설치에 붙는 무작위
-  ID), IP 주소로 추정한 대략적인 위치(국가·지역)를 기록합니다. 앱은 사용자 ID를 정하지
-  않고, 이름·이메일·게임 저장 파일을 보내지 않으며, 이 통계를 광고에 쓰지 않습니다.
-  전송은 암호화(HTTPS)됩니다. 개발자는 Firebase 보고서에서 합계만 봅니다.
-  휴대폰의 SIM, 통신망 또는 지역 설정이 유럽경제지역, 영국, 스위스이면 이 통계를
-  끕니다. Google의 정보 처리 방식: https://firebase.google.com/support/privacy
-- **보관 기간.** Google Analytics는 이벤트 정보를 최대 14개월(개발자의 Analytics
-  설정에 정한 보관 기간) 동안 보관한 뒤 지웁니다. 앱을 지우면 앱
-  인스턴스 ID가 사라져 이후 정보가 이전 정보와 이어지지 않습니다. 이름이 붙지 않은
-  정보라 개발자가 특정 개인의 통계를 찾아 지울 수는 없습니다.
-- **권한.** 앱은 인터넷 접근, 네트워크 상태, 화면 꺼짐 방지(wake lock, 통계
-  라이브러리가 사용)만 씁니다. 허용을 묻는 권한은 요청하지 않습니다.
+**광고 (안드로이드만).** 안드로이드 앱은 Google 모바일 광고 SDK(AdMob)로
+플레이 중간 쉬는 지점과, 이용자가 직접 고른 보상형 광고를 보여 줍니다. 광고를
+보여 주고 측정하고 부정 행위를 막으려고 Google이 다음 정보를 수집·처리할 수
+있습니다:
+- 기기 광고 ID, 앱 세트 ID와 그 밖의 기기 식별자, 해당하는 경우 기기에 로그인한 계정과 관련된
+  식별자
+- IP 주소 (대략적인 위치를 추정할 수 있음)
+- 앱 실행, 탭, 광고·동영상 조회 같은 앱 활동
+- 앱 실행 시간, 중단율, 에너지 사용량 같은 앱과 광고 SDK의 진단 정보
+Google의 정보 사용 방식: https://policies.google.com/technologies/partner-sites
+광고 ID는 안드로이드 설정(설정 › 개인정보 보호 › 광고)에서 재설정·삭제하거나
+맞춤 광고를 끌 수 있습니다.
+
+**동의.** 유럽경제지역, 영국, 스위스 이용자에게는 광고를 요청하기 전에 Google
+동의 양식(User Messaging Platform)으로 동의를 받습니다. 선택은 나중에 일시정지
+메뉴(개인정보 옵션)에서 바꿀 수 있습니다.
+
+**구매 (안드로이드만).** 선택 구매(광고 제거, 스타터 팩, 꾸미기 아이템)는
+Google Play 결제로 처리됩니다. 결제는 Google이 처리하며 개발자는 결제 정보를 볼
+수 없습니다. 앱은 이용자의 Google 계정이 어떤 상품을 가지고 있는지만 받아서
+잠금 해제와 구매 복원에 씁니다.
+
+**기기 안에만 저장.** 앱은 기기 안에만 다음을 저장합니다: 게임 진행 상황(저장
+파일), "Playtest results" 화면용 간단한 플레이 기록(플레이 시간, 마을 단계, 업그레이드,
+사냥·제작·판매 수), 보유 상품, 간단한 숫자(광고 노출 수, 직접 고른 보상형 광고 수, 구매
+수). 이용자가 직접 기록 코드를 복사해 개발자에게 보내지 않는 한 기기 밖으로 나가지
+않으며, 앱을 지우거나 앱 저장공간을 지우면 함께 지워집니다.
+
+**익명 플레이 통계 (안드로이드만, 유럽경제지역·영국·스위스 제외).** 이용자가 어디까지
+가는지, 어디가 너무 어려운지, 광고 때문에 떠나는지 보려고 안드로이드 앱은 익명 플레이
+이벤트 몇 가지를 Google Analytics for Firebase로 보냅니다:
+- 새 게임의 시작: 처음 몬스터를 쓰러뜨림, 처음 무기를 팖, 처음 업그레이드를 삼(각 한 번,
+  그때까지 플레이한 초)
+- 진행: 새 시대 도달(누적 플레이 시간 분, 막 끝난 시대에 동굴에서 사냥한 초와 옛 재료·지금
+  시대 재료를 들고 걸은 초), 대장장이가 쓰러짐(그때 시대), 새 마을 시작(몇 번째 마을, 얻은
+  조각, 끝낸 마을에서 플레이한 분, 그 마을 마지막 시대의 같은 세 가지 시간), 자리를 비운 동안
+  번 코인 받기(비운 시간 분)
+- 한 번 플레이할 때마다: 플레이한 시간, 그때 시대, 쓰러뜨린 몬스터 수, 텃밭에서 딴 작물 수,
+  텃밭에 머문 초
+- 청동기부터 텃밭: 텃밭 한 칸 수확(어떤 작물, 시대, 몇 번째 마을, 거름을 몇 개 넣었는지)
+- 엔딩: 엔딩 도달(몇 번째 마을, 그 마을에서 플레이한 분)
+- 엔딩 뒤: 마을 시작(몇 번째 마을), 오늘의 의뢰 시작·끝(시대, 몇 번째 마을, 걸린 초, 시간
+  안에 끝냈는지), 전시관에 무기 올림(어떤 무기, 별 몇 개, 몇 번째 마을)
+- 광고와 상점: 광고 노출(종류), 보상 광고 제안과 시청(어떤 보상), 상점 화면 열기(그때 시대),
+  상품 구매(상품 이름), 이 설치가 속한 광고 시험 묶음. 묶음은 기기에서 무작위로 한 번
+  정하며, 새로 설치한 일부에게는 사냥 사이에 나오는 광고를 보여 주지 않고 둘을 비교합니다.
+
+Firebase는 이와 함께 앱 실행과 세션, 인앱 구매 이벤트(상품, 가격), 기기 모델, 안드로이드·앱
+버전, 앱 인스턴스 ID(이 설치에 붙는 무작위 ID), IP 주소로 추정한 대략적인 위치(국가·지역)를
+기록합니다. 앱은 사용자 ID를 정하지 않고, 이름·이메일·게임 저장 파일을 보내지 않으며,
+통계용으로 광고 ID를 수집하지 않습니다. 이 통계를 광고를 고르거나 맞춤 광고를 하는 데 쓰지
+않습니다. 전송은 암호화(HTTPS)됩니다. 개발자는 Firebase 보고서에서 합계만 볼 수 있고, 특정
+개인에 대한 정보는 보지 않습니다. Google 동의 양식이 적용되는 곳(유럽경제지역, 영국,
+스위스)에서는 이 통계를 끕니다.
+Google의 정보 처리 방식: https://firebase.google.com/support/privacy
+
+**서버에서 받는 게임 설정 (안드로이드만, 유럽경제지역·영국·스위스 제외).** 앱은 시작할 때
+Firebase 원격 설정(Remote Config)에서 광고 간격 같은 설정 몇 가지를 받아 옵니다. 이때 이
+설치에 붙는 무작위 ID, 앱 버전, 기기의 언어·국가·시간대·안드로이드 버전, IP 주소가 Google에
+전달됩니다. 플레이 기록은 함께 보내지 않습니다.
+
+**보관 기간.** Google Analytics는 이벤트 정보를 최대 14개월(개발자의 Analytics 설정에 정한
+보관 기간) 동안 보관한 뒤 지웁니다. 앱을 지우면 앱 인스턴스 ID가 사라져 이후 정보가 이전
+정보와 이어지지 않습니다. 이름이 붙지 않은 정보라 개발자가 특정 개인의 통계를 찾아 지울
+수는 없습니다.
+
+**권한 (안드로이드).** 앱은 인터넷 접근, 네트워크 상태, 광고 ID(광고), Google Play 결제, 화면
+꺼짐 방지(wake lock, 광고·통계 라이브러리가 사용)를 씁니다. 허용을 묻는 권한은 요청하지
+않습니다.
+
+**이전 테스트 버전.** 0.5.0 전의 비공개 테스트 버전에는 광고와 결제가 없고, 서버에서 게임 설정을
+받지 않으며, 휴대폰의 SIM, 통신망 또는 지역 설정이 유럽경제지역, 영국, 스위스이면 통계를
+끕니다.
+
+**그 밖의 정보 없음.** 앱은 이름, 이메일, 연락처, 위치를 묻지 않습니다. 자체 오류 보고, 계정,
+그 밖의 외부 SDK가 없습니다.
 
 **아동.** 이 앱은 만 13세 미만 아동을 대상으로 하지 않습니다.
 
-**변경.** 광고나 결제를 넣는 등 내용이 바뀌면 그 버전을 내기 전에 이 방침을 고치고
-위 날짜를 바꿉니다.
+**변경.** 내용이 바뀌면 그 버전을 내기 전에 이 방침을 고치고 위 날짜를 바꿉니다.
 
 **문의.** jgkim0514@gmail.com
