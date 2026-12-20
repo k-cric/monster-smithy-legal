@@ -1,6 +1,6 @@
 # Monster Smithy — Privacy Policy / 개인정보처리방침
 
-Last updated / 최종 수정: 2026-12-17
+Last updated / 최종 수정: 2026-12-20
 
 Monster Smithy ("the app") is a game made by an individual developer.
 
@@ -31,9 +31,11 @@ Platform) before ads are requested. You can change your choice later from the
 app's pause menu (Privacy options).
 
 **Purchases (Android only).** Optional purchases (remove ads, a starter pack,
-cosmetic items) are handled by Google Play Billing. Google processes your payment;
+cosmetic items, a coin pouch) are handled by Google Play Billing. Google processes your payment;
 the developer never sees your payment details. The app only receives which
-items your Google account owns, so it can unlock them and restore them.
+items your Google account owns, so it can unlock them and restore them. The coin
+pouch is used once and cannot be restored. So that one purchase is never handed over
+twice, the app keeps the purchase number from Google Play in the save file on your device.
 
 **Kept only on your device.** The app keeps on your device: your game progress
 (the save file), a small play log used by the "Playtest results" screen (play time,
@@ -129,10 +131,12 @@ Google의 정보 사용 방식: https://policies.google.com/technologies/partner
 동의 양식(User Messaging Platform)으로 동의를 받습니다. 선택은 나중에 일시정지
 메뉴(개인정보 옵션)에서 바꿀 수 있습니다.
 
-**구매 (안드로이드만).** 선택 구매(광고 제거, 스타터 팩, 꾸미기 아이템)는
+**구매 (안드로이드만).** 선택 구매(광고 제거, 스타터 팩, 꾸미기 아이템, 코인 주머니)는
 Google Play 결제로 처리됩니다. 결제는 Google이 처리하며 개발자는 결제 정보를 볼
 수 없습니다. 앱은 이용자의 Google 계정이 어떤 상품을 가지고 있는지만 받아서
-잠금 해제와 구매 복원에 씁니다.
+잠금 해제와 구매 복원에 씁니다. 코인 주머니는 한 번 쓰는 상품이라 복원되지
+않습니다. 같은 구매가 두 번 지급되지 않도록 앱은 Google Play가 준 구매 번호를
+기기 안의 저장 파일에 적어 둡니다.
 
 **기기 안에만 저장.** 앱은 기기 안에만 다음을 저장합니다: 게임 진행 상황(저장
 파일), "Playtest results" 화면용 간단한 플레이 기록(플레이 시간, 마을 단계, 업그레이드,
