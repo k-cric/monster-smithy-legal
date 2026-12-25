@@ -1,6 +1,6 @@
 # Monster Smithy — Privacy Policy / 개인정보처리방침
 
-Last updated / 최종 수정: 2026-12-22
+Last updated / 최종 수정: 2026-12-25
 
 Monster Smithy ("the app") is a game made by mecchafun (메차펀), an
 individual developer.
@@ -55,16 +55,13 @@ Android app sends a few anonymous play events to Google Analytics for Firebase:
 - First steps after a new installation, each once: the title screen appearing (with the seconds
   the app took to start), a new game started (with the seconds spent on the title screen), and,
   with the seconds played until then, the first few steps walked, leaving the village fence for
-  the first time, the first hit on a monster and the first weapon forged; also closing the first
-  hints with the X (which hint, the seconds played).
+  the first time, the first hit on a monster and the first weapon forged; also closing the first hints with the X (which hint, the seconds played), and the third, fifth and tenth round of hunting, forging and selling (the seconds played).
 - Progress: reaching a new era (with total play minutes and, for the era just finished, the
   seconds it took, the seconds spent hunting in the cave and walking old and new materials
   home, how many monsters the smith defeated and how many materials went into the bag); the
   smith falling (the era); starting a new village (which village, the shards earned, the
   minutes played in the village just finished and the same numbers for its last era).
-- Sessions: the length of a play session, the era, how many monsters the smith defeated, how
-  many crops were picked in the garden and the seconds spent in the garden. After a new
-  installation also the furthest of the first steps reached so far.
+- Sessions: the length of a play session, the era, how many monsters the smith defeated, how many crops were picked in the garden, the seconds spent in the garden and how many weapons were sold. After a new installation also the furthest of the first steps reached so far.
 - Garden, from the bronze age: a garden plot picked (which crop, the era, the village, how
   much fertilizer went into it and how many crops turned out rare or very rare) and a rare
   crop sold (which crop, how rare, the coins, the era, the village).
@@ -169,14 +166,13 @@ Google Play 결제로 처리됩니다. 결제는 Google이 처리하며 개발�
   그때까지 플레이한 초)
 - 새로 설치한 뒤의 첫 단계(각 한 번): 타이틀 화면이 나타남(앱이 켜지는 데 걸린 초), 새 게임을
   시작함(타이틀에 머문 초), 그리고 그때까지 플레이한 초와 함께 처음 몇 걸음을 걸음, 처음
-  마을 울타리 밖으로 나감, 처음 몬스터를 때림, 처음 무기를 만듦. 첫 안내를 X로 닫음(어느
-  안내였는지, 플레이한 초)
+  마을 울타리 밖으로 나감, 처음 몬스터를 때림, 처음 무기를 만듦. 첫 안내를 X로 닫음(어느 안내였는지, 플레이한 초). 사냥·제작·판매 한 바퀴를 세 번째, 다섯 번째, 열 번째 마침(각 한 번, 플레이한 초)
 - 진행: 새 시대 도달(누적 플레이 시간 분, 막 끝난 시대에 걸린 초, 동굴에서 사냥한 초, 옛
   재료·지금 시대 재료를 들고 걸은 초, 쓰러뜨린 몬스터 수, 가방에 넣은 재료 수), 대장장이가
   쓰러짐(그때 시대), 새 마을 시작(몇 번째 마을, 얻은 조각, 끝낸 마을에서 플레이한 분, 그 마을
   마지막 시대의 같은 숫자들)
 - 한 번 플레이할 때마다: 플레이한 시간, 그때 시대, 쓰러뜨린 몬스터 수, 텃밭에서 딴 작물 수,
-  텃밭에 머문 초. 새로 설치한 경우에는 그때까지 도달한 마지막 첫 단계도 함께 보냄
+  텃밭에 머문 초, 판 무기 수. 새로 설치한 경우에는 그때까지 도달한 마지막 첫 단계도 함께 보냄
 - 청동기부터 텃밭: 텃밭 한 칸 수확(어떤 작물, 시대, 몇 번째 마을, 거름을 몇 개 넣었는지, 희귀·
   매우 희귀 작물이 몇 개 나왔는지), 희귀 작물 판매(어떤 작물, 얼마나 희귀한지, 받은 코인, 시대,
   몇 번째 마을)
