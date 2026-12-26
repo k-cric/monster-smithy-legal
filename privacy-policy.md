@@ -1,6 +1,6 @@
 # Monster Smithy — Privacy Policy / 개인정보처리방침
 
-Last updated / 최종 수정: 2026-12-25
+Last updated / 최종 수정: 2026-12-26
 
 Monster Smithy ("the app") is a game made by mecchafun (메차펀), an
 individual developer.
@@ -61,7 +61,7 @@ Android app sends a few anonymous play events to Google Analytics for Firebase:
   home, how many monsters the smith defeated and how many materials went into the bag); the
   smith falling (the era); starting a new village (which village, the shards earned, the
   minutes played in the village just finished and the same numbers for its last era).
-- Sessions: the length of a play session, the era, how many monsters the smith defeated, how many crops were picked in the garden, the seconds spent in the garden and how many weapons were sold. After a new installation also the furthest of the first steps reached so far.
+- Sessions: the length of a play session, the era, how many monsters the smith defeated, how many crops were picked in the garden, the seconds spent in the garden and how many weapons were sold. After a new installation also the furthest of the first steps reached so far. Each play session also sends the minutes played since the last new era, building, upgrade or rune pillar, how many buildings and upgrades were bought, and the kind of thing done last (such as hunting, selling or the garden).
 - Garden, from the bronze age: a garden plot picked (which crop, the era, the village, how
   much fertilizer went into it and how many crops turned out rare or very rare) and a rare
   crop sold (which crop, how rare, the coins, the era, the village).
@@ -172,7 +172,7 @@ Google Play 결제로 처리됩니다. 결제는 Google이 처리하며 개발�
   쓰러짐(그때 시대), 새 마을 시작(몇 번째 마을, 얻은 조각, 끝낸 마을에서 플레이한 분, 그 마을
   마지막 시대의 같은 숫자들)
 - 한 번 플레이할 때마다: 플레이한 시간, 그때 시대, 쓰러뜨린 몬스터 수, 텃밭에서 딴 작물 수,
-  텃밭에 머문 초, 판 무기 수. 새로 설치한 경우에는 그때까지 도달한 마지막 첫 단계도 함께 보냄
+  텃밭에 머문 초, 판 무기 수. 새로 설치한 경우에는 그때까지 도달한 마지막 첫 단계도 함께 보냄. 한 번 플레이할 때마다 마지막으로 새 시대, 건물, 강화, 룬 기둥에 도달한 뒤 플레이한 분, 산 건물과 강화 수, 마지막으로 한 일의 종류(사냥, 판매, 텃밭 등)도 함께 보냄
 - 청동기부터 텃밭: 텃밭 한 칸 수확(어떤 작물, 시대, 몇 번째 마을, 거름을 몇 개 넣었는지, 희귀·
   매우 희귀 작물이 몇 개 나왔는지), 희귀 작물 판매(어떤 작물, 얼마나 희귀한지, 받은 코인, 시대,
   몇 번째 마을)
