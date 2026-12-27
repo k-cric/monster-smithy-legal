@@ -1,6 +1,6 @@
 # Monster Smithy — Privacy Policy / 개인정보처리방침
 
-Last updated / 최종 수정: 2026-12-26
+Last updated / 최종 수정: 2026-12-27
 
 Monster Smithy ("the app") is a game made by mecchafun (메차펀), an
 individual developer.
@@ -56,11 +56,12 @@ Android app sends a few anonymous play events to Google Analytics for Firebase:
   the app took to start), a new game started (with the seconds spent on the title screen), and,
   with the seconds played until then, the first few steps walked, leaving the village fence for
   the first time, the first hit on a monster and the first weapon forged; also closing the first hints with the X (which hint, the seconds played), and the third, fifth and tenth round of hunting, forging and selling (the seconds played).
-- Progress: reaching a new era (with total play minutes and, for the era just finished, the
-  seconds it took, the seconds spent hunting in the cave and walking old and new materials
-  home, how many monsters the smith defeated and how many materials went into the bag); the
-  smith falling (the era); starting a new village (which village, the shards earned, the
-  minutes played in the village just finished and the same numbers for its last era).
+- Progress: reaching a new era (which village, with total play minutes and, for the era
+  just finished, the seconds it took, the seconds spent hunting in the cave and walking
+  old and new materials home, how many monsters the smith defeated and how many materials
+  went into the bag); the smith falling (the era); starting a new village (which village,
+  the shards earned, the minutes played in the village just finished and the same numbers
+  for its last era).
 - Sessions: the length of a play session, the era, how many monsters the smith defeated, how many crops were picked in the garden, the seconds spent in the garden and how many weapons were sold. After a new installation also the furthest of the first steps reached so far. Each play session also sends the minutes played since the last new era, building, upgrade or rune pillar, how many buildings and upgrades were bought, and the kind of thing done last (such as hunting, selling or the garden).
 - Garden, from the bronze age: a garden plot picked (which crop, the era, the village, how
   much fertilizer went into it and how many crops turned out rare or very rare) and a rare
@@ -68,7 +69,13 @@ Android app sends a few anonymous play events to Google Analytics for Firebase:
 - The ending: reaching it (which village, the minutes played in it).
 - After the ending: a village beginning (which village), today's commission started and
   finished (the era, the village, the seconds it took and whether it was finished in time)
-  and a weapon added to the showcase (which weapon, how many stars, the village).
+  and a weapon added to the showcase (which weapon, how many stars, the village). On
+  expeditions also: an expedition beginning (which expedition, which village), the first
+  ice found and the first frost weapon put on the sled (which village, the seconds played
+  in it), a sled filled (which village, the era, how many so far), a raid ending (which
+  village, the era, which attempt, whether it was held off and which side was hit most)
+  and an expedition's boss being beaten (which expedition, the minutes played in that
+  village and how often the smith fell).
 - Ads and store: an ad being shown (which kind), a reward ad being offered and watched (which
   reward; for coins towards a goal also why it was offered, the share of coins still missing
   and the minutes without progress), the store screen being opened (the era), an item being
@@ -167,9 +174,8 @@ Google Play 결제로 처리됩니다. 결제는 Google이 처리하며 개발�
 - 새로 설치한 뒤의 첫 단계(각 한 번): 타이틀 화면이 나타남(앱이 켜지는 데 걸린 초), 새 게임을
   시작함(타이틀에 머문 초), 그리고 그때까지 플레이한 초와 함께 처음 몇 걸음을 걸음, 처음
   마을 울타리 밖으로 나감, 처음 몬스터를 때림, 처음 무기를 만듦. 첫 안내를 X로 닫음(어느 안내였는지, 플레이한 초). 사냥·제작·판매 한 바퀴를 세 번째, 다섯 번째, 열 번째 마침(각 한 번, 플레이한 초)
-- 진행: 새 시대 도달(누적 플레이 시간 분, 막 끝난 시대에 걸린 초, 동굴에서 사냥한 초, 옛
-  재료·지금 시대 재료를 들고 걸은 초, 쓰러뜨린 몬스터 수, 가방에 넣은 재료 수), 대장장이가
-  쓰러짐(그때 시대), 새 마을 시작(몇 번째 마을, 얻은 조각, 끝낸 마을에서 플레이한 분, 그 마을
+- 진행: 새 시대 도달(몇 번째 마을, 누적 플레이 시간 분, 막 끝난 시대에 걸린 초, 동굴에서 사냥한 초, 옛 재료·지금 시대 재료를 들고 걸은 초,
+  쓰러뜨린 몬스터 수, 가방에 넣은 재료 수), 대장장이가 쓰러짐(그때 시대), 새 마을 시작(몇 번째 마을, 얻은 조각, 끝낸 마을에서 플레이한 분, 그 마을
   마지막 시대의 같은 숫자들)
 - 한 번 플레이할 때마다: 플레이한 시간, 그때 시대, 쓰러뜨린 몬스터 수, 텃밭에서 딴 작물 수,
   텃밭에 머문 초, 판 무기 수. 새로 설치한 경우에는 그때까지 도달한 마지막 첫 단계도 함께 보냄. 한 번 플레이할 때마다 마지막으로 새 시대, 건물, 강화, 룬 기둥에 도달한 뒤 플레이한 분, 산 건물과 강화 수, 마지막으로 한 일의 종류(사냥, 판매, 텃밭 등)도 함께 보냄
@@ -177,8 +183,10 @@ Google Play 결제로 처리됩니다. 결제는 Google이 처리하며 개발�
   매우 희귀 작물이 몇 개 나왔는지), 희귀 작물 판매(어떤 작물, 얼마나 희귀한지, 받은 코인, 시대,
   몇 번째 마을)
 - 엔딩: 엔딩 도달(몇 번째 마을, 그 마을에서 플레이한 분)
-- 엔딩 뒤: 마을 시작(몇 번째 마을), 오늘의 의뢰 시작·끝(시대, 몇 번째 마을, 걸린 초, 시간
-  안에 끝냈는지), 전시관에 무기 올림(어떤 무기, 별 몇 개, 몇 번째 마을)
+- 엔딩 뒤: 마을 시작(몇 번째 마을), 오늘의 의뢰 시작·끝(시대, 몇 번째 마을, 걸린 초, 시간 안에 끝냈는지), 전시관에 무기 올림(어떤 무기, 별 몇
+  개, 몇 번째 마을). 원정에서는 원정 시작(몇 번째 원정, 몇 번째 마을), 첫 얼음을 얻음과 첫 서리 무기를 썰매에 실음(몇 번째 마을, 그 마을에서
+  플레이한 초), 썰매를 다 채움(몇 번째 마을, 시대, 지금까지 채운 수), 습격이 끝남(몇 번째 마을, 시대, 몇 번째 시도, 막았는지, 가장 많이 맞은
+  쪽), 원정의 대장을 이김(몇 번째 원정, 그 마을에서 플레이한 분, 쓰러진 횟수)도 보냄
 - 광고와 상점: 광고 노출(종류), 보상 광고 제안과 시청(어떤 보상. 목표 코인 광고는 제안한 이유,
   모자란 코인의 비율, 진행이 없던 분도 함께), 상점 화면 열기(그때 시대), 상품 구매(상품 이름), 이
   설치가 속한 광고 시험 묶음. 묶음은 기기에서 무작위로 한 번
