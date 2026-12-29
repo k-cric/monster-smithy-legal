@@ -1,6 +1,6 @@
 # Monster Smithy — Privacy Policy / 개인정보처리방침
 
-Last updated / 최종 수정: 2026-12-27
+Last updated / 최종 수정: 2026-12-29
 
 Monster Smithy ("the app") is a game made by mecchafun (메차펀), an
 individual developer.
@@ -79,8 +79,8 @@ Android app sends a few anonymous play events to Google Analytics for Firebase:
 - Ads and store: an ad being shown (which kind), a reward ad being offered and watched (which
   reward; for coins towards a goal also why it was offered, the share of coins still missing
   and the minutes without progress), the store screen being opened (the era), an item being
-  bought (which product), and which ad test group this installation is in. The group is picked at random once, on the
-  device: some new installations see no ads between trips, so that the two can be compared.
+  bought (which product), tapping a buy button in the store (which product, the era), a purchase not going through (which product, the reason, such as cancelled), the “No more ads” button being shown and tapped after an ad (the era), and which ad test group this installation is in. The group is picked at random once, on the
+  device: some new installations see no ads between trips, so that the two can be compared. Opening the store, tapping a buy button, an item being bought and a purchase not going through also record which screen the player came from.
 - Coin pouch: its button being shown and tapped (why it was offered, the share of coins still
   missing, the minutes without progress, the coins it gives), the coins being delivered (how
   many, the era, whether it was after a restart) or the purchase not going through (the
@@ -103,6 +103,19 @@ appear. For this Google receives a random installation ID, the app version, the 
 language, country, time zone and Android version, and the IP address. No play records are
 sent with it.
 
+**Notifications (Android only, outside the EEA, the UK and Switzerland, only if you turn
+them on).** If you turn on update news, the app receives notifications through Firebase
+Cloud Messaging. For this Google receives a random installation ID, a notification token,
+the app version and device information such as the model and Android version.
+Notifications are used only for news about new versions, never for ads. You can turn them
+off at any time in the pause menu or in Android settings; turning them off in the pause
+menu deletes the notification token. Receiving and opening a notification may also be
+recorded in the play statistics.
+
+**Checking for updates (Android only).** The app asks Google Play whether a new version is
+available and, if so, offers the update. Google Play handles the check and the
+installation.
+
 **How long.** Google Analytics keeps the event data for at most 14 months (the retention
 period set in the developer's Analytics settings) and then deletes it. Uninstalling the app
 removes the app-instance ID, so new data can no longer be linked to earlier data. Because
@@ -111,7 +124,7 @@ nothing names you, the developer cannot find one person's statistics to delete t
 **Permissions (Android).** The app uses internet access, network state, the advertising ID
 (ads), Google Play purchases, wake lock (needed by the ads and statistics libraries), and
 vibration (a short buzz on strong hits and upgrades, which you can switch off in the pause
-menu). It does not ask for any permission that shows a prompt.
+menu). Only when you turn notifications on, Android 13 or later asks you to allow them. The app does not ask for any other permission that shows a prompt.
 
 **Earlier test versions.** Closed-test versions before 0.5.0 have no ads and no purchases, do
 not ask for game settings from the server, and switch the statistics off when the phone's SIM,
@@ -188,9 +201,9 @@ Google Play 결제로 처리됩니다. 결제는 Google이 처리하며 개발�
   플레이한 초), 썰매를 다 채움(몇 번째 마을, 시대, 지금까지 채운 수), 습격이 끝남(몇 번째 마을, 시대, 몇 번째 시도, 막았는지, 가장 많이 맞은
   쪽), 원정의 대장을 이김(몇 번째 원정, 그 마을에서 플레이한 분, 쓰러진 횟수)도 보냄
 - 광고와 상점: 광고 노출(종류), 보상 광고 제안과 시청(어떤 보상. 목표 코인 광고는 제안한 이유,
-  모자란 코인의 비율, 진행이 없던 분도 함께), 상점 화면 열기(그때 시대), 상품 구매(상품 이름), 이
+  모자란 코인의 비율, 진행이 없던 분도 함께), 상점 화면 열기(그때 시대), 상품 구매(상품 이름), 상점에서 구매 버튼을 누름(상품 이름, 그때 시대), 구매가 완료되지 않음(상품 이름, 취소 같은 이유), 광고가 끝난 뒤 ‘광고 없애기’ 버튼이 나옴과 누름(그때 시대), 이
   설치가 속한 광고 시험 묶음. 묶음은 기기에서 무작위로 한 번
-  정하며, 새로 설치한 일부에게는 사냥 사이에 나오는 광고를 보여 주지 않고 둘을 비교합니다.
+  정하며, 새로 설치한 일부에게는 사냥 사이에 나오는 광고를 보여 주지 않고 둘을 비교합니다. 상점 열기, 구매 버튼 누름, 상품 구매, 구매가 완료되지 않음 기록에는 어느 화면에서 왔는지도 함께 보냅니다.
 - 코인 주머니: 구매 버튼이 나옴과 누름(제안한 이유, 모자란 코인의 비율, 진행이 없던 분, 주는
   코인), 코인 지급(코인 수, 시대, 다시 켠 뒤에 지급했는지), 구매가 완료되지 않음(취소 같은
   이유). 이 설치에서 산 적이 있으면 앱을 켤 때마다 산 횟수도 보냄
@@ -209,6 +222,14 @@ Firebase 원격 설정(Remote Config)에서 광고 간격 같은 설정 몇 가�
 설치에 붙는 무작위 ID, 앱 버전, 기기의 언어·국가·시간대·안드로이드 버전, IP 주소가 Google에
 전달됩니다. 플레이 기록은 함께 보내지 않습니다.
 
+**알림 (안드로이드만, 유럽경제지역·영국·스위스 제외, 이용자가 켠 경우만).** 업데이트 소식 알림을 켜면 앱은 Firebase 클라우드 메시징으로 알림을
+받습니다. 이때 이 설치에 붙는 무작위 ID와 알림용 토큰, 앱 버전, 기기 모델과 안드로이드 버전 같은 기기 정보가 Google에 전달됩니다. 알림은 새 버전
+소식에만 쓰고 광고를 보내지 않습니다. 일시정지 메뉴나 안드로이드 설정에서 언제든 끌 수 있으며, 일시정지 메뉴에서 끄면 알림용 토큰을 지웁니다. 알림을 받고
+열었다는 기록도 플레이 통계에 남을 수 있습니다.
+
+**새 버전 확인 (안드로이드만).** 앱은 Google Play에 새 버전이 있는지 물어보고, 있으면 업데이트를 안내합니다. 확인과 설치는 Google
+Play가 처리합니다.
+
 **보관 기간.** Google Analytics는 이벤트 정보를 최대 14개월(개발자의 Analytics 설정에 정한
 보관 기간) 동안 보관한 뒤 지웁니다. 앱을 지우면 앱 인스턴스 ID가 사라져 이후 정보가 이전
 정보와 이어지지 않습니다. 이름이 붙지 않은 정보라 개발자가 특정 개인의 통계를 찾아 지울
@@ -216,8 +237,7 @@ Firebase 원격 설정(Remote Config)에서 광고 간격 같은 설정 몇 가�
 
 **권한 (안드로이드).** 앱은 인터넷 접근, 네트워크 상태, 광고 ID(광고), Google Play 결제, 화면
 꺼짐 방지(wake lock, 광고·통계 라이브러리가 사용), 진동(강한 타격과 업그레이드 때 짧게 울리며
-일시정지 메뉴에서 끌 수 있음)을 씁니다. 허용을 묻는 권한은 요청하지
-않습니다.
+일시정지 메뉴에서 끌 수 있음)을 씁니다. 이용자가 알림을 켤 때만 안드로이드 13 이상에서 알림 허용을 묻습니다. 그 밖에 허용을 묻는 권한은 요청하지 않습니다.
 
 **이전 테스트 버전.** 0.5.0 전의 비공개 테스트 버전에는 광고와 결제가 없고, 서버에서 게임 설정을
 받지 않으며, 휴대폰의 SIM, 통신망 또는 지역 설정이 유럽경제지역, 영국, 스위스이면 통계를
